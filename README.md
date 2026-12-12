@@ -57,13 +57,12 @@ From FortnitePorting-linux/src/, publish a self-contained build:
 dotnet publish FortnitePorting -c Release --self-contained -r linux-x64 -o "./Release" -p:PublishSingleFile=true -p:DebugType=None -p:DebugSymbols=false -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
-## Links
+## Links (NOT mine - Do not report issues through these links!)
 
-- [Website](https://fortniteporting.app)
-- [Discord](https://discord.gg/fortniteporting)
-- [GitHub](https://github.com/h4lfheart/FortnitePorting)
-- [X / Twitter](https://twitter.com/FortnitePorting)
-- [Support on Ko-fi](https://ko-fi.com/h4lfheart)
+- [Original project's Website](https://fortniteporting.app)
+- [Original project's Discord](https://discord.gg/fortniteporting)
+- [Original project's GitHub](https://github.com/h4lfheart/FortnitePorting)
+- [Support h4lfheart on Ko-fi](https://ko-fi.com/h4lfheart)
 
 ## License
 
