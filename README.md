@@ -1,3 +1,8 @@
+# Note:
+I am a hobbyist programmer. This project is solely made for my own changes to FortnitePorting-linux, and is intended to be where I test any changes before submitting them to the original project. As such, this project WILL have bugs- Install at your own risk!
+
+Below is a modified version of the original README, with changes relevant to this version.
+
 <div align="center">
 
 # Fortnite Porting
@@ -15,28 +20,15 @@
 
 ## Requirements
 
-- Windows x64
+- Linux x64 - Other architectures are untested.
 - A local Fortnite installation or wifi strong enough for On-Demand mode
 - [Blender 4.2+](https://www.blender.org/download/) and/or [Unreal Engine 5.8+](https://www.unrealengine.com/en-US/download) for live import
 
 Blender and Unreal Engine are only required when exporting directly to those applications. Assets can also be exported to a folder.
 
-> [!NOTE]
-> Community-maintained forks are available for other platforms: [FortnitePortingMac](https://github.com/skythumbnails/FortnitePortingMac) and [FortnitePorting-linux](https://github.com/fclivaz42/FortnitePorting-linux). These are not officially supported by this repository.
-
 ## Installation
 
-Download the latest release from [GitHub Releases](../../releases/latest).
-
-> [!IMPORTANT]
-> Direct export to **Blender** and **Unreal Engine** requires their respective companion plugins. Install and manage them from the **Plugin** Tab inside Fortnite Porting.
-
-## Quick Start
-
-1. Download and launch `FortnitePorting.exe`.
-2. Complete the initial setup using **Latest Installed**, **On-Demand**, or a **Custom** installation.
-3. If exporting to Blender or Unreal Engine, install the appropriate companion plugin from the **Plugin** Tab.
-4. Open the **Assets** Tab, select an item, choose an export target, and export.
+There are currently no prebuilt executables for my fork of FortnitePorting-linux. Refer to the **Building from Source** section below.
 
 ## Export Targets
 
@@ -51,18 +43,18 @@ Download the latest release from [GitHub Releases](../../releases/latest).
 
 ## Building from Source
 
-Fortnite Porting requires the [.NET SDK](https://dotnet.microsoft.com/download) and currently targets Windows x64.
+Fortnite Porting requires the [.NET SDK](https://dotnet.microsoft.com/download). This fork is made specifically to target Linux x64.
 
 Clone the repository with its submodules:
 
 ```sh
-git clone https://github.com/h4lfheart/FortnitePorting --recursive
+git clone https://github.com/PRIZM-sys/FortnitePorting-linux --recursive
 ```
 
-From the repository root, publish a self-contained build:
+From FortnitePorting-linux/src/, publish a self-contained build:
 
 ```sh
-dotnet publish FortnitePorting -c Release --self-contained -r win-x64 -o "./Release" -p:PublishSingleFile=true -p:DebugType=None -p:DebugSymbols=false -p:IncludeNativeLibrariesForSelfExtract=true
+dotnet publish FortnitePorting -c Release --self-contained -r linux-x64 -o "./Release" -p:PublishSingleFile=true -p:DebugType=None -p:DebugSymbols=false -p:IncludeNativeLibrariesForSelfExtract=true
 ```
 
 ## Links
