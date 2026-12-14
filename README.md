@@ -43,7 +43,7 @@ There are currently no prebuilt executables for my fork of FortnitePorting-linux
 
 ## Building from Source
 
-Fortnite Porting requires the [.NET SDK](https://dotnet.microsoft.com/download). This fork is made specifically to target Linux x64.
+Fortnite Porting requires the [.NET SDK](https://dotnet.microsoft.com/download) to build. This fork is made specifically to target Linux x64.
 
 Clone the repository with its submodules:
 
@@ -56,6 +56,7 @@ From FortnitePorting-linux/src/, publish a self-contained build:
 ```sh
 dotnet publish FortnitePorting -c Release --self-contained -r linux-x64 -o "./Release" -p:PublishSingleFile=true -p:DebugType=None -p:DebugSymbols=false -p:IncludeNativeLibrariesForSelfExtract=true
 ```
+This will create a single .appimage file.
 
 ## Links (NOT mine - Do not report issues through these links!)
 
