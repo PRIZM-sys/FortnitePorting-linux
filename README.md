@@ -1,5 +1,5 @@
 # Note:
-I am a hobbyist programmer. This project is solely made for my own changes to FortnitePorting-linux, and is intended to be where I test any changes before submitting them to the original project. As such, this project WILL have bugs- Install at your own risk!
+I am a hobbyist programmer. I'm not very experienced in .NET applications, and I WILL NOT use AI chatbots to code for me. As such, this project WILL have bugs- Install and use at your own risk!
 
 Below is a modified version of the original README, with changes relevant to this version.
 
@@ -28,7 +28,7 @@ Blender and Unreal Engine are only required when exporting directly to those app
 
 ## Installation
 
-There are currently no prebuilt executables for my fork of FortnitePorting-linux. Refer to the **Building from Source** section below.
+There are currently no prebuilt executables for my fork of FortnitePorting-linux. Please refer to [Building from Source.](https://github.com/PRIZM-sys/FortnitePorting-linux/tree/main#building-from-source)
 
 ## Export Targets
 
