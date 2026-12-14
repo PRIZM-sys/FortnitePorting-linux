@@ -56,7 +56,7 @@ From FortnitePorting-linux/src/, publish a self-contained build:
 ```sh
 dotnet publish FortnitePorting -c Release --self-contained -r linux-x64 -o "./Release" -p:PublishSingleFile=true -p:DebugType=None -p:DebugSymbols=false -p:IncludeNativeLibrariesForSelfExtract=true
 ```
-This will create a single .appimage file.
+This will create a single executable file.
 
 ## Links (NOT mine - Do not report issues through these links!)
 
