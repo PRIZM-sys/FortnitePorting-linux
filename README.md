@@ -28,7 +28,7 @@ Blender and Unreal Engine are only required when exporting directly to those app
 
 ## Installation
 
-There are currently no prebuilt executables for my fork of FortnitePorting-linux. Refer to the **Building from Source** section below.
+There are currently no prebuilt executables for my fork of FortnitePorting-linux. Please refer to [Building from Source.](https://github.com/PRIZM-sys/FortnitePorting-linux/tree/main#building-from-source)
 
 ## Export Targets
 
